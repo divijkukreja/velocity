@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Velocity sitemap</title>
+<meta name="claude:search" content="Visual sitemap for the Velocity loan consultancy website: a tree from the home page to loan pages, tools, partner banks, about, FAQ, contact and legal pages, with each page's URL and where it lives in the current one-page build. Soft teal and apricot cards; like an information architecture diagram.">
+<link rel="icon" href="assets/velocity-mark.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&family=Fraunces:opsz,wght,SOFT@9..144,600,60&display=swap" rel="stylesheet">
+<style>
+/* VOICE clear planning document; IDEA a route map from home to every page; PICTURE the tree itself, root to branches; COLOUR brand lagoon, mist, apricot; TYPE Fraunces + Figtree; LAYOUT root card, connector, grid of branch cards */
+:root{color-scheme:light dark;--bg:light-dark(#FBF8F3,#111A1B);--ink:light-dark(#1E2B2D,#EDF2F0);--mute:light-dark(#5D6A6B,#A5B3B2);--lag:light-dark(#2F6E70,#86C4BF);--mist:light-dark(#DCEBE7,#1B2B2C);--apr:light-dark(#F4DCCB,#3A2C24);--card:light-dark(#fff,#182324);--line:light-dark(#E7E1D8,#2A3839);--con:light-dark(#9BC3BC,#3D6463)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:Fraunces,Georgia,serif;font-weight:600;font-variation-settings:"SOFT" 60;line-height:1.08;margin:0;text-wrap:balance}
+h1{font-size:clamp(34px,4.6vw,52px)}
+.band{padding:clamp(36px,5vw,72px) max(5vw,18px)}.wrap{max-width:1240px;margin:0 auto}.mute{color:var(--mute)}
+a{color:inherit}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<section class="band"><div class="wrap">
+ <div style="display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap"><img src="assets/velocity-mark.svg" alt="Velocity" width="44" height="44"><a href="index.html" style="color:var(--lag);font-weight:600;text-decoration:none;min-height:44px;display:inline-flex;align-items:center">← Back to the website</a></div>
+ <h1 style="margin-top:24px">Velocity sitemap</h1>
+ <p class="mute" style="max-width:66ch;margin-top:12px">The full site plan, from the home page down. Today everything runs as one fast page; each card shows where that content lives now, so it can be split into separate pages later without rewriting anything.</p>
+ <div style="display:flex;flex-wrap:wrap;gap:16px;margin-top:18px;font-size:14px" class="mute"><span><b style="color:var(--lag)">●</b> Live in this build (tap to open)</span><span><b style="color:#E3A448">●</b> Planned page</span></div>
+</div></section>
+
+<style>
+.root{display:flex;justify-content:center;position:relative;padding-bottom:36px}
+.root a{display:flex;align-items:center;gap:12px;padding:16px 26px;border-radius:22px;background:var(--lag);color:light-dark(#fff,#0E1718);text-decoration:none;font-weight:600;font-size:18px;box-shadow:0 12px 32px -12px rgba(30,43,45,.3)}
+.root a small{font-weight:400;opacity:.8;font-size:14px}
+.root::after{content:"";position:absolute;bottom:0;left:50%;height:36px;border-left:2px solid var(--con)}
+.tree{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;position:relative;padding-top:22px;border-top:2px solid var(--con)}
+.br{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:20px;position:relative}
+.br::before{content:"";position:absolute;top:-24px;left:28px;height:22px;border-left:2px solid var(--con)}
+.br h2{font-size:20px;display:flex;justify-content:space-between;gap:8px;align-items:baseline}
+.br code{font-size:13px;color:var(--mute);display:block;margin:2px 0 10px;overflow-wrap:anywhere}
+.br ul{list-style:none;margin:0;padding:0;border-left:2px solid var(--mist);display:grid;gap:2px}
+.br li a,.br li span{display:flex;justify-content:space-between;gap:8px;padding:7px 0 7px 14px;text-decoration:none;font-size:15px;min-height:36px;align-items:center}
+.br li a:hover{color:var(--lag)}
+.dot{width:9px;height:9px;border-radius:50%;flex:none;background:#E3A448}.dot.live{background:var(--lag)}
+.br.warm{background:linear-gradient(160deg,var(--apr),var(--card))}.br.cool{background:linear-gradient(160deg,var(--mist),var(--card))}
+.br:nth-child(n+5)::before{display:none}@media(max-width:1000px){.tree{grid-template-columns:repeat(2,minmax(0,1fr))}.br:nth-child(n+3)::before{display:none}}
+@media(max-width:560px){.br:nth-child(n)::before{display:block}.tree{grid-template-columns:minmax(0,1fr);border-top:0;border-left:2px solid var(--con);padding:0 0 0 18px;margin-left:10px}.br::before{top:28px;left:-20px;height:0;width:18px;border-left:0;border-top:2px solid var(--con)}.root{justify-content:flex-start}.root::after{left:11px}}
+</style>
+<section class="band" style="padding-top:0"><div class="wrap">
+ <div class="root"><a href="index.html#top">Home <small>/</small></a></div>
+ <div class="tree" id="tree"></div>
+</div></section>
+
+<style>
+.xml{display:flex;flex-wrap:wrap;gap:12px;align-items:center;padding:22px;border-radius:24px;background:var(--mist)}
+.xml a{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:999px;background:var(--lag);color:light-dark(#fff,#0E1718);text-decoration:none;font-weight:600}
+</style>
+<section class="band" style="padding-top:0"><div class="wrap">
+ <div class="xml"><a href="sitemap.xml">Open sitemap.xml</a><span class="mute" style="flex:1 1 280px">The search-engine version of this map. Swap the placeholder domain, velocity.example, for the real one before launch and submit it in Google Search Console.</span></div>
+</div></section>
+
+<script>
+{
+// [title, url, live anchor or '', children]
+const T=[
+ ['Loans','/loans/','loans',[['Home loan','/loans/home-loan','loans'],['Balance transfer','/loans/balance-transfer','loans'],['Loan against property','/loans/loan-against-property','loans'],['Business loan','/loans/business-loan','loans'],['Personal loan','/loans/personal-loan','loans'],['Car loan','/loans/car-loan','loans'],['Education loan','/loans/education-loan','loans']],'cool'],
+ ['Tools','/tools/','emi',[['EMI calculator','/tools/emi-calculator','emi'],['Eligibility check','/tools/eligibility','eligibility'],['Document checklist','/tools/documents','documents']],'warm'],
+ ['How it works','/how-it-works','process',[['Four-step process','/how-it-works#steps','process'],['Why Velocity','/how-it-works#why','process']],''],
+ ['Partner banks','/partner-banks','top',[['Axis Bank','/partner-banks/axis-bank',''],['HDFC Bank','/partner-banks/hdfc-bank',''],['ICICI Bank','/partner-banks/icici-bank','']],''],
+ ['About','/about','',[['Our story','/about#story',''],['Team','/about/team',''],['Careers','/careers','']],''],
+ ['FAQ','/faq','faq',[['Fees and charges','/faq#fees','faq'],['Credit score','/faq#credit','faq'],['Timelines','/faq#timelines','faq']],'cool'],
+ ['Contact','/contact','contact',[['Book a free call','/contact#call','contact'],['Office hours','/contact#hours','contact']],'warm'],
+ ['Legal','/legal/','',[['Privacy policy','/legal/privacy',''],['Terms of use','/legal/terms',''],['Disclaimer','/legal/disclaimer',''],['Brand guide','/brand','brand.html']],'']
+];
+const esc=s=>s.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const href=a=>a.endsWith('.html')?a:'index.html#'+a;
+const item=([t,u,a])=>a?`<li><a href="${href(a)}"><span style="padding:0">${esc(t)}</span><i class="dot live" title="Live"></i></a></li>`:`<li><span>${esc(t)}<i class="dot" title="Planned"></i></span></li>`;
+document.getElementById('tree').innerHTML=T.map(([t,u,a,kids,cls])=>`<div class="br ${cls}"><h2>${a?`<a href="${href(a)}" style="text-decoration:none">${esc(t)}</a>`:esc(t)}<i class="dot${a?' live':''}"></i></h2><code>${esc(u)}</code><ul>${kids.map(item).join('')}</ul></div>`).join('');
+}
+</script>
+</body>
+</html>

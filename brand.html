@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Velocity brand guide</title>
+<meta name="claude:search" content="Brand guide for Velocity, a loan consultancy: logo, mark, clear space, colour palette with hex values, typography and interface components. Soft lagoon teal, apricot and honey on porcelain, with Fraunces and Figtree. Like a compact brand book or style guide.">
+<link rel="icon" href="assets/velocity-mark.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&family=Fraunces:opsz,wght,SOFT@9..144,500..650,60&display=swap" rel="stylesheet">
+<style>
+/* VOICE calm brand book; IDEA a printed swatch book; PICTURE the logo large on its own field; COLOUR the brand palette itself; TYPE Fraunces + Figtree; LAYOUT stacked plates */
+:root{color-scheme:light dark;--bg:light-dark(#FBF8F3,#111A1B);--ink:light-dark(#1E2B2D,#EDF2F0);--mute:light-dark(#5D6A6B,#A5B3B2);--lag:light-dark(#2F6E70,#86C4BF);--mist:light-dark(#DCEBE7,#1B2B2C);--apr:light-dark(#F4DCCB,#3A2C24);--card:light-dark(#fff,#182324);--line:light-dark(#E7E1D8,#2A3839)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:600;font-variation-settings:"SOFT" 60;line-height:1.08;margin:0;text-wrap:balance}
+h1{font-size:clamp(36px,5vw,56px)}h2{font-size:clamp(26px,3vw,34px);margin-bottom:8px}
+.band{padding:clamp(40px,6vw,80px) max(5vw,18px)}.wrap{max-width:1180px;margin:0 auto}.mute{color:var(--mute)}
+.top{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}.top a{color:var(--lag);font-weight:600;text-decoration:none;min-height:44px;display:inline-flex;align-items:center}
+.dk{display:none}@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .lt{display:none}:root:not([data-theme=light]) .dk{display:inline}}:root[data-theme=dark] .lt{display:none}:root[data-theme=dark] .dk{display:inline}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<div class="band" style="padding-bottom:0"><div class="wrap top"><span><img class="lt" src="assets/velocity-logo.svg" alt="Velocity" height="40"><img class="dk" src="assets/velocity-logo-light.svg" alt="Velocity" height="40"></span><a href="index.html">← Back to the website</a></div></div>
+
+<style>
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;margin-top:28px}
+.plate{border-radius:30px;min-height:300px;display:grid;place-items:center;padding:32px;position:relative}
+.plate img{max-width:80%;height:auto}.plate .cap{position:absolute;left:22px;bottom:16px;font-size:13px}
+@media(max-width:760px){.hero{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" style="padding-top:28px"><div class="wrap">
+ <h1>Velocity brand guide</h1>
+ <p class="mute" style="max-width:62ch;margin-top:12px">Velocity helps people borrow calmly. The brand should feel like a trusted family advisor: warm, unhurried and clear, never flashy or technical.</p>
+ <div class="hero">
+  <div class="plate" style="background:var(--card);border:1px solid var(--line)"><img src="assets/velocity-logo.svg" alt="Velocity logo, full colour" width="380"><span class="cap mute">Primary lockup on porcelain or white</span></div>
+  <div class="plate" style="background:#1E2B2D"><img src="assets/velocity-logo-light.svg" alt="Velocity logo, light" width="380"><span class="cap" style="color:#A9B8B6">Light lockup on deep ink or lagoon</span></div>
+  <div class="plate" style="background:var(--mist)"><img src="assets/velocity-mark.svg" alt="Velocity mark" width="150"><span class="cap mute">Mark: app icon, favicon, avatar</span></div>
+  <div class="plate" style="background:var(--apr);text-align:left;place-items:start;align-content:center">
+   <h3 style="font-size:22px">The idea behind the mark</h3>
+   <p style="margin-top:10px;max-width:40ch">A V drawn as one confident stroke that climbs higher on the right: progress you can see. The honey dot at its tip is the goal reached, a home, a business, a degree. The rounded tile keeps it friendly.</p>
+  </div>
+ </div>
+</div></section>
+
+<style>
+.rules{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:20px}
+.rules div{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:22px}.rules b{display:block;margin-bottom:6px}
+@media(max-width:760px){.rules{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" style="padding-top:0"><div class="wrap">
+ <h2>Using the logo</h2>
+ <div class="rules">
+  <div><b>Clear space</b><span class="mute">Keep space equal to half the mark's height on every side. Nothing else enters it.</span></div>
+  <div><b>Minimum size</b><span class="mute">Lockup at least 96 px wide on screen (25 mm in print). Below that, use the mark alone, down to 16 px.</span></div>
+  <div><b>Don't</b><span class="mute">Recolour, stretch, add shadows or outlines, rotate, or set the wordmark in another font. Never place it on a busy photo without a solid panel behind it.</span></div>
+ </div>
+</div></section>
+
+<style>
+.sw{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:20px}
+.s{border-radius:22px;overflow:hidden;border:1px solid var(--line);background:var(--card)}
+.s i{display:block;height:120px}.s div{padding:14px 16px}.s b{display:block}.s code{font-size:14px;color:var(--mute)}.s span{display:block;font-size:14px;color:var(--mute);margin-top:4px}
+.copy{margin-top:8px;min-height:36px;padding:0 12px;border-radius:999px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:500 13px Figtree,sans-serif;cursor:pointer}
+@media(max-width:860px){.sw{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section class="band" style="padding-top:0"><div class="wrap">
+ <h2>Colour</h2>
+ <p class="mute">Soft, earthy and generous with white space. Lagoon leads; apricot and mist make the soft fields; honey is used sparingly, for one highlight per screen.</p>
+ <div class="sw" id="sw"></div>
+</div></section>
+
+<style>
+.type{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;margin-top:20px}
+.type>div{background:var(--card);border:1px solid var(--line);border-radius:26px;padding:26px}
+.type .spec{font-size:14px;color:var(--mute);margin-top:12px}
+@media(max-width:760px){.type{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" style="padding-top:0"><div class="wrap">
+ <h2>Typography</h2>
+ <div class="type">
+  <div><p style="font:600 48px/1.05 Fraunces,serif;font-variation-settings:'SOFT' 60">Aa Bb ₹ 44,186</p><p style="font:600 26px/1.2 Fraunces,serif;margin-top:10px">The right loan, without the runaround.</p><p class="spec">Fraunces, weight 600, soft axis 60. Headlines, big numbers, quotes. Sentence case, never all caps.</p></div>
+  <div><p style="font:500 48px/1.05 Figtree,sans-serif">Aa Bb 123</p><p style="font-size:17px;margin-top:10px">One conversation with us gets your case in front of three partner banks, with the paperwork done properly.</p><p class="spec">Figtree 400 / 500 / 600. Body 16–17 px, labels 15 px, fine print 13 px minimum.</p></div>
+ </div>
+</div></section>
+
+<style>
+.comp{display:flex;flex-wrap:wrap;gap:16px;align-items:center;margin-top:20px;padding:28px;border-radius:28px;background:linear-gradient(150deg,var(--mist),var(--apr))}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:999px;font:600 16px Figtree,sans-serif;text-decoration:none}
+.glass{background:light-dark(rgba(255,255,255,.58),rgba(24,36,37,.62));border:1px solid light-dark(rgba(255,255,255,.85),rgba(255,255,255,.1));-webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px);box-shadow:0 12px 32px -12px rgba(30,43,45,.18)}
+.voice{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;margin-top:20px}.voice div{border-radius:22px;padding:22px;background:var(--card);border:1px solid var(--line)}
+@media(max-width:760px){.voice{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" style="padding-top:0"><div class="wrap">
+ <h2>Interface</h2>
+ <p class="mute">Rounded, soft and layered. Frosted glass is reserved for things that float over imagery: the header, hero cards and step cards. Radii: 999 px buttons, 22–30 px cards.</p>
+ <div class="comp">
+  <span class="btn" style="background:#2F6E70;color:#fff">Book a free call</span>
+  <span class="btn glass" style="color:var(--ink)">Estimate my EMI</span>
+  <span class="glass" style="border-radius:24px;padding:18px 22px"><small class="mute">Monthly EMI</small><b style="display:block;font:600 32px Fraunces,serif">₹44,186</b></span>
+  <span class="glass" style="border-radius:999px;padding:8px 14px;font-weight:600">● HDFC Bank</span>
+ </div>
+ <h2 style="margin-top:48px">Voice</h2>
+ <div class="voice">
+  <div><b>We say</b><p class="mute">"We'll explain the sanction letter line by line." Plain words, short sentences, the next step always clear.</p></div>
+  <div><b>We avoid</b><p class="mute">"Instant approval guaranteed!" No pressure, no promises the bank hasn't made, no jargon without an explanation.</p></div>
+ </div>
+</div></section>
+
+<style>.dl{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}.dl a{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:999px;background:var(--card);border:1px solid var(--line);color:var(--ink);text-decoration:none;font-weight:500}</style>
+<section class="band" style="padding-top:0"><div class="wrap">
+ <h2>Files</h2>
+ <p class="mute">Open a file, then save it from your browser. SVGs scale to any size; the wordmark is outlined, so no font is needed.</p>
+ <div class="dl">
+  <a href="assets/velocity-logo.svg">Logo, full colour (SVG)</a><a href="assets/velocity-logo-light.svg">Logo, light (SVG)</a><a href="assets/velocity-mark.svg">Mark (SVG)</a>
+  <a href="assets/velocity-logo.png">Logo (PNG, 2000 px)</a><a href="assets/velocity-mark-1024.png">Mark (PNG, 1024 px)</a><a href="assets/apple-touch-icon.png">App icon (PNG, 180 px)</a>
+ </div>
+</div></section>
+
+<script>
+{
+const SW=[['Lagoon','#2F6E70','Primary. Buttons, links, key panels'],['Deep ink','#1E2B2D','Text, footer, dark grounds'],['Porcelain','#FBF8F3','Page background'],['Mist','#DCEBE7','Soft fields, icon tiles'],['Apricot','#F4DCCB','Warm fields, gradients'],['Sage','#A8CDC6','Illustration, hills, dividers'],['Honey','#E3A448','Accent. One highlight per screen'],['Stone','#5D6A6B','Secondary text']];
+const box=document.getElementById('sw');
+box.innerHTML=SW.map(([n,h,u])=>`<div class="s"><i style="background:${h}"></i><div><b>${n}</b><code>${h}</code><span>${u}</span><button class="copy" data-h="${h}">Copy hex</button></div></div>`).join('');
+box.addEventListener('click',async e=>{const b=e.target.closest('.copy');if(!b)return;try{await navigator.clipboard.writeText(b.dataset.h);b.textContent='Copied'}catch{b.textContent=b.dataset.h}setTimeout(()=>b.textContent='Copy hex',1600)});
+}
+</script>
+</body>
+</html>
